@@ -1,5 +1,7 @@
 # Installation
 
+Angdoom comes from the upstream repository: https://github.com/tetron/angdoom
+
 `angdoom` links against **libggi**, used by `vectorize.c` only to draw a debug visualization of sector
 boundaries after the WAD has already been written to disk. Ubuntu 22.04 (and current Debian/Ubuntu in
 general) no longer ships `libggi-dev` — the GGI project was dropped from the repos years ago — so it has to
