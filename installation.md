@@ -2,6 +2,8 @@
 
 Angdoom provient du dépôt d'origine : https://github.com/tetron/angdoom
 
+Cette version d'Angdoom se trouve dans le dépôt : https://github.com/HackTechDev/Angdoom_v2
+
 `angdoom` est lié à **libggi**, utilisée par `vectorize.c` uniquement pour dessiner une visualisation de
 débogage des limites de secteurs, une fois le WAD déjà écrit sur le disque. Ubuntu 22.04 (et les versions
 actuelles de Debian/Ubuntu en général) ne fournit plus `libggi-dev` — le projet GGI a été retiré des dépôts
